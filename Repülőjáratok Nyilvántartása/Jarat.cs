@@ -4,8 +4,37 @@ using System.Text;
 
 namespace Repülőjáratok_Nyilvántartása
 {
-    internal class Jarat
+    public class Jarat
     {
-        public string JaratSzam { get; set; }
+        public string Jaratszam { get; set; }
+        public string Celallomas { get; set; }
+        public string Legitarsasag { get; set; }
+        public int TavolsagKm { get; set; }
+        public int Jegyar { get; set; }
+        public int EladottJegyek { get; set; }
+
+        public Jarat(string sor)
+        {
+            string[] adatok = sor.Split(';');
+            Jaratszam = adatok[0];
+            Celallomas = adatok[0];
+            Legitarsasag = adatok[0];
+            TavolsagKm = int.Parse(adatok[0]);
+            Jegyar = int.Parse(adatok[0]);
+            EladottJegyek = int.Parse(adatok[0]);
+        }
+        public int OsszesBevetel()
+        {
+            return Jegyar * EladottJegyek;
+        }
+        public bool LegitarsasagEgyezik(string keresettLegitarsasag)
+        {
+            return Legitarsasag.ToUpper() == keresettLegitarsasag.ToUpper();
+        }
+        public override string ToString()
+        {
+            return $"[{Jaratszam}] {Celallomas} ({Legitarsasag}) - Távolság: {TavolsagKm} km | Jegyár: {Jegyar} Ft | Utasok: {EladottJegyek} fő";
+        }
     }
+
 }
