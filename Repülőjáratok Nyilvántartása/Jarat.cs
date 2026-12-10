@@ -17,11 +17,11 @@ namespace Repülőjáratok_Nyilvántartása
         {
             string[] adatok = sor.Split(';');
             Jaratszam = adatok[0];
-            Celallomas = adatok[0];
-            Legitarsasag = adatok[0];
-            TavolsagKm = int.Parse(adatok[0]);
-            Jegyar = int.Parse(adatok[0]);
-            EladottJegyek = int.Parse(adatok[0]);
+            Celallomas = adatok[1];
+            Legitarsasag = adatok[2];
+            TavolsagKm = int.Parse(adatok[3]);
+            Jegyar = int.Parse(adatok[4]);
+            EladottJegyek = int.Parse(adatok[5]);
         }
         public int OsszesBevetel()
         {
