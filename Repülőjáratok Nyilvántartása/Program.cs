@@ -29,7 +29,7 @@ Console.WriteLine($"Átlagos jegyár: {atlagAr:N0} Ft");
 Console.WriteLine($"Legrövidebb repülési távolság: {legrovidebb} km");
 Console.WriteLine($"Legmagasabb jegyár: {legdragabb:N0} Ft");
 Console.WriteLine($"Wizz Air járatok száma: {WizzDb} db");
-Console.WriteLine($"Van 3000 km-nél távolabbi járat? {(vanHosszu ? "Igen" : "Nem")}\n");
+Console.WriteLine($"Van 3000 km-nél távolabbi járat? {(vanHosszu ? "Igen" : "Nem")}");
 
 Console.WriteLine("\nLégitársaság kereső");
 Console.Write("Add meg a keresett légitársaság nevét: ");
@@ -56,4 +56,4 @@ foreach (Jarat k in adatok)
     }
 }
 File.WriteAllLines("fapados_jaratok.txt", kimenet);
-Console.WriteLine($"\nSikeresen elmentve {kimenet.Count} db 30 000 Ft alatti járat a 'fapados_jaratok.txt' fájlba."); File.WriteAllLines("fapados_jaratok.txt", kimenet); Console.WriteLine($"\nSikeresen elmentve {kimenet.Count} db 30 000 Ft alatti járat a 'fapados_jaratok.txt' fájlba.");
+Console.WriteLine($"\nSikeresen elmentve {kimenet.Count} db 30 000 Ft alatti járat a 'fapados_jaratok.txt' fájlba."); 
