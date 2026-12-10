@@ -1,0 +1,7 @@
+LH-1334;Frankfurt;Lufthansa;980;42000;145
+BA-867;London;British Airways;1450;38500;168
+W6-2341;Barcelona;Wizz Air;1550;24000;180
+FR-8412;Róma;Ryanair;960;19500;175
+AF-1295;Párizs;Air France;1250;46000;132
+W6-2455;Dubai;Wizz Air;4350;68000;210
+LH-1677;München;Lufthansa;560;35000;110
